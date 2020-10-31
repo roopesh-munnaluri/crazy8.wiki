@@ -1,3 +1,4 @@
 Sprint Reports
-
-[Sprint Report 1](sprint-report-1)
+- [[Sprint Report]]
+ - [[Sprint Report]]
+= [Sprint Report 1](sprint-report-1)
